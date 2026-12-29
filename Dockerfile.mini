@@ -1,0 +1,5 @@
+FROM node:lts-slim
+WORKDIR /app
+COPY opencode ./opencode
+COPY packages/cli/dist-node ./packages/cli/dist-node
+ENTRYPOINT ["/app/opencode"]
